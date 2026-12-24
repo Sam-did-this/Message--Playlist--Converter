@@ -4,7 +4,7 @@ main.py — Create Spotify playlists from a long message, one playlist per chunk
 Usage:
     python main.py --file message.txt            # recommended for long messages
     python main.py                               # paste message, then Ctrl+D
-    python main.py --file message.txt --title "Para Camila"
+    python main.py --file message.txt --title "My title"
     python main.py --test                        # reuse TEST_PLAYLIST_IDS
     python main.py --file unsent.txt --start 4   # resume after a failure
 """
